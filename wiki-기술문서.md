@@ -9,5 +9,5 @@
 <br/>
 
 ## 정보 링크
-- github PR 기능으로 코드리뷰하는 방법](https://www.notion.so/tiaz0128/github-PR-7670e79fa04148269daed13c7a4d8a3f)
+- [github PR 기능으로 코드리뷰하는 방법](https://www.notion.so/tiaz0128/github-PR-7670e79fa04148269daed13c7a4d8a3f)
 - HTML 화면 구현 설계를 하는 방법
