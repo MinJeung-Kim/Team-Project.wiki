@@ -9,5 +9,9 @@
 <br/>
 
 ## 정보 링크
-- [github PR 기능으로 코드리뷰하는 방법](https://www.notion.so/tiaz0128/github-PR-7670e79fa04148269daed13c7a4d8a3f)
-- HTML 화면 구현 설계를 하는 방법
+
+|일시|구분|주제|작성자|
+|--|--|--|--| 
+|2021-03-04 / 21:00|공유|[github PR 기능으로 코드리뷰하는 방법](https://www.notion.so/tiaz0128/github-PR-7670e79fa04148269daed13c7a4d8a3f)|tiaz|
+|2021-03-02 / 17:00|공유|[HTML 화면 구현 설계를 하는 방법]|김민정|
+
