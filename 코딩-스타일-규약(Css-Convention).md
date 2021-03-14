@@ -34,3 +34,11 @@ https://ui.toast.com/fe-guide/ko_CODING-CONVENTION
 </p>  
 <br/>
  
+<hr/>
+
+## [CSScomb path](https://github.com/mrmlnc/vscode-csscomb) 설정 방법
+<p align="left">
+	<img src="https://i.imgur.com/v4nRlq8.png" width="80%" height="50%"/>
+</p>  
+<br/>
+
