@@ -19,5 +19,8 @@ https://ui.toast.com/fe-guide/ko_CODING-CONVENTION
 <br/>
 
 <p align="left">
-	<img src="https://i.imgur.com/TlNiXcB.png" width="55%" height="50%"/>
+	<img src="https://i.imgur.com/TlNiXcB.png" width="80%" height="50%"/>
 </p>  
+<br/>
+ 
+### 2. [csscomb.js](https://github.com/csscomb/csscomb.js/tree/dev/config) 다운로드
