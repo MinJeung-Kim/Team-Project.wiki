@@ -23,4 +23,14 @@ https://ui.toast.com/fe-guide/ko_CODING-CONVENTION
 </p>  
 <br/>
  
-### 2. [csscomb.js](https://github.com/csscomb/csscomb.js/tree/dev/config) 다운로드
+### 2. [csscomb.js](https://github.com/csscomb/csscomb.js/tree/dev/config) 다운로드 및 설정 수정
+```css
+"block-indent": "  ",
+...
+"space-between-declarations": "\n",
+```
+<p align="left">
+	<img src="https://i.imgur.com/c8GqsDr.png" width="50%" height="30%"/>
+</p>  
+<br/>
+ 
