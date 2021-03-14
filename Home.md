@@ -23,6 +23,7 @@
 
 |일시|구분|주제|작성자|
 |--|--|--|--|
+|2021-03-14 / 20:29|기술선정|[Grid 오픈소스 사용 논의](https://github.com/MinJeung-Kim/Team-Project/issues/13)|김민정|
 |2021-03-10 / 21:00|회의|[진행 사항 및 계획](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.03.10)|김민정| 
 |2021-03-02 / 18:00|회의|[프로젝트 주제 선정](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.03.02)|김민정| 
 
