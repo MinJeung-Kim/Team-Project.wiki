@@ -15,7 +15,7 @@ https://ui.toast.com/fe-guide/ko_CODING-CONVENTION
 <hr/>
 
 ## CSScomb 사용 방법
-### 1. Ctrl + Shift + x -> 'csscomb' 검색
+### 1. Ctrl + Shift + x -> 'csscomb' 검색 -> Install
 <br/>
 
 <p align="left">
