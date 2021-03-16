@@ -13,6 +13,7 @@
 
 |일시|구분|주제|작성자|
 |--|--|--|--| 
+|2021-03-16 / 19:38|공유|[자바스크립트 기본](https://github.com/MinJeung-Kim/Team-Project/issues/26#issue-832652429)|박서윤|
 |2021-03-16 / 11:39|공유|[drawio 공유 방법](https://github.com/MinJeung-Kim/Team-Project/wiki/drawio-%EA%B3%B5%EC%9C%A0-%EB%B0%A9%EB%B2%95)|김민정|
 |2021-03-14 / 23:57|공유|[코딩 스타일 규약(CssConvention)](https://github.com/MinJeung-Kim/Team-Project/wiki/%EC%BD%94%EB%94%A9-%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B7%9C%EC%95%BD(Css-Convention))|김민정|
 |2021-03-12 / 09:00|공유|[PR 작성법](https://www.notion.so/tiaz0128/PR-615d573a777e4c47848639ad4dc48a27)|tiaz|
