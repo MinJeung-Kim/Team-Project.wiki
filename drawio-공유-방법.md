@@ -22,6 +22,8 @@
  
 # 3. 수정 후 저장(Ctrl + S)
 # 4. 다른 사람이 수정한 부분 적용하기 
+<br/>
+
 ## ➡ File => Synchronize
 <p align="center">
 	<img src=https://i.imgur.com/VCL9tnp.png" width="50%" height="50%"/>
