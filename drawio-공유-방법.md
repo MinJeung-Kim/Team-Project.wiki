@@ -1,7 +1,7 @@
 # 1. [drawio사이트](https://app.diagrams.net) 접속
 <br/>
 
-## ➡ Open Exisiting Diagram => MinJeung-Kim/Team-Project => master => Nike.com => NikeERP.drawio
+## ➡ Open Exisiting Diagram => MinJeung-Kim/Team-Project => draw/erp(브랜치 선택) => Nike.com => NikeERP.drawio
 
 <p align="center">
 	<img src=https://i.imgur.com/IxRx58v.gif" width="80%" height="50%"/>
