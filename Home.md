@@ -20,9 +20,10 @@
 - 공유한 정보는 필요한 경우 [wiki 기술문서](https://github.com/MinJeung-Kim/Team-Project/wiki/wiki-%EA%B8%B0%EC%88%A0%EB%AC%B8%EC%84%9C)에 추가한다.
 
 <br/>
-
+https://github.com/MinJeung-Kim/Team-Project/wiki/2021.03.17
 |일시|구분|주제|작성자|
 |--|--|--|--|
+|2021-03-17 / 21:00|회의|[전체적 UI 페이지 코드리뷰](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.03.17)|김예담|
 |2021-03-14 / 20:29|기술선정|[Grid 오픈소스 사용 논의](https://github.com/MinJeung-Kim/Team-Project/issues/13)|김민정|
 |2021-03-10 / 21:00|회의|[진행 사항 및 계획](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.03.10)|김민정| 
 |2021-03-02 / 18:00|회의|[프로젝트 주제 선정](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.03.02)|김민정| 
