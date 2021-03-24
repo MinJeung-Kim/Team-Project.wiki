@@ -23,6 +23,7 @@
 
 |일시|구분|주제|작성자|
 |--|--|--|--|
+|2021-03-24 / 21:00|회의|[전체적 UI 페이지 코드리뷰](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.03.24)|김보미|
 |2021-03-22 / 17:10|회의|[오픈소스 결정 및 코드 리뷰](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.03.22)|박서윤|
 |2021-03-17 / 21:00|회의|[전체적 UI 페이지 코드리뷰](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.03.17)|김예담|
 |2021-03-14 / 20:29|기술선정|[Grid 오픈소스 사용 논의](https://github.com/MinJeung-Kim/Team-Project/issues/13)|김민정|
