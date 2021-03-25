@@ -23,7 +23,7 @@
 
 |일시|구분|주제|작성자|
 |--|--|--|--|
-|2021-03-25 / 17:00|회의|[오픈소스 최종 결정](https://github.com/MinJeung-Kim/Team-Project/wiki/_new)|김민정|
+|2021-03-25 / 17:00|회의|[오픈소스 최종 결정](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.03.25)|김민정|
 |2021-03-24 / 21:00|회의|[전체적 UI 페이지 코드리뷰](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.03.24)|김보미|
 |2021-03-22 / 17:10|회의|[오픈소스 결정 및 코드 리뷰](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.03.22)|박서윤|
 |2021-03-17 / 21:00|회의|[전체적 UI 페이지 코드리뷰](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.03.17)|김예담|
