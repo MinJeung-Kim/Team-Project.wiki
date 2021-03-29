@@ -31,7 +31,7 @@ gnvNavLi.forEach(function (userItem) {
   userItem.addEventListener('mouseenter', mouseEntEvent);
 });
 
-function mouseEntEvent(event) { 
+function mouseEntEvent() { 
   gnvSub.style.display = 'block'; 
 }
 ```
@@ -55,7 +55,7 @@ const gnvSub = document.querySelector('.gnv-sub');
 
 gnvSub.addEventListener('mouseleave', mouseLeaveEvent);
 
-function mouseLeaveEvent(event) {
+function mouseLeaveEvent() {
   gnvSub.style.display = 'none'; 
 }
 ```
