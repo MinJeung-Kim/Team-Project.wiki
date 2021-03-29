@@ -60,6 +60,9 @@ function mouseLeaveEvent() {
 }
 ```
 <br/> 
+<p align="center">
+	<img src="" width="80%" height="50%"/>
+</p>
 <br/> 
 
 참조 사이트 : [버블링과 캡처링](https://ko.javascript.info/bubbling-and-capturing)
