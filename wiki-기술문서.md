@@ -13,7 +13,7 @@
 
 |일시|구분|주제|작성자|
 |--|--|--|--| 
-|2021-03-29 / 11:00|공유|[버블링과 캡처링]()|김민정|
+|2021-03-29 / 11:00|공유|[버블링과 캡처링](https://github.com/MinJeung-Kim/Team-Project/wiki/%EB%B2%84%EB%B8%94%EB%A7%81(bubbling)%EA%B3%BC-%EC%BA%A1%EC%B2%98%EB%A7%81(capturing))|김민정|
 |2021-03-16 / 21:23|공유|[AOP와 CORS에러](https://github.com/MinJeung-Kim/Team-Project/pull/14#issue-592480167)|김예담|
 |2021-03-16 / 19:38|공유|[자바스크립트 기본](https://github.com/MinJeung-Kim/Team-Project/issues/26#issue-832652429)|박서윤|
 |2021-03-16 / 11:39|공유|[drawio 공유 방법](https://github.com/MinJeung-Kim/Team-Project/wiki/drawio-%EA%B3%B5%EC%9C%A0-%EB%B0%A9%EB%B2%95)|김민정|
