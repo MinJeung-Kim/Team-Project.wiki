@@ -1,6 +1,6 @@
 # 버블링과 캡처링을 사용한 index.html 메뉴 구현   
 ```
-참조 파일 : comm-header.html, src/comm-header.js  
+참조 파일 : comm-header.html, src/comm-header-menu.js  
 ``` 
 
 <br/> 
