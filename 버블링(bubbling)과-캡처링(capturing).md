@@ -2,6 +2,7 @@
 ```
 참조 파일 : comm-header.html, src/comm-header.js  
 ``` 
+
 <br/> 
 <h2>
 
@@ -24,12 +25,41 @@
 </h2>
 
 ```javascript
+const gnvNavLi = document.querySelectorAll('.gnv__nav > li');
+
 gnvNavLi.forEach(function (userItem) {
   userItem.addEventListener('mouseenter', mouseEntEvent);
 });
 
-function mouseEntEvent(event) {
-  console.log(event.target);
-  gnvSub.style.display = 'block';
-  gnvNavLi.style.cssText = 'border-bottom: 3px solid #111';
+function mouseEntEvent(event) { 
+  gnvSub.style.display = 'block'; 
 }
+```
+<br/> 
+
++ 자식요소```.gnv__nav > li```에 이벤트 핸들러를 걸어 놓으면 버블링이 발생하여 마우스가 자식 요소 범위를 벗어나도 동작이 됨.
+
+<br/> 
+<hr/>
+<h2>
+
+```diff 
+! 캡처링
+- 버블링과 반대 개념으로 조상 요소에 할당된 핸들러가 자식 요소까지 동작. 
+
+``` 
+</h2> 
+
+```javascript
+const gnvSub = document.querySelector('.gnv-sub');
+
+gnvSub.addEventListener('mouseleave', mouseLeaveEvent);
+
+function mouseLeaveEvent(event) {
+  gnvSub.style.display = 'none'; 
+}
+```
+<br/> 
+<br/> 
+
+참조 사이트 : [버블링과 캡처링](https://ko.javascript.info/bubbling-and-capturing)
