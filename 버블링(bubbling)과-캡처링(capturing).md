@@ -61,8 +61,11 @@ gnvNav.addEventListener('mouseover', mouseOverEvent);
 
 ``` 
 </h2> 
-+ 자식 요소에 이벤트 핸들러를 등록.
 
+<br/> 
+
++ 자식 요소에 이벤트 핸들러를 등록.
+ 
 <br/> 
 
 ![CVDM5cw02f](https://user-images.githubusercontent.com/79193369/112797005-becc5d80-90a5-11eb-84ee-3b48e3d33958.gif)
