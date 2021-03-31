@@ -42,7 +42,7 @@ gnvNavLi.forEach(function (userItem) {
   userItem.addEventListener('mouseenter', mouseEntEvent);
 });
 
-// 버블링을 이용한 이벤트 핸들러 제어
+// 🔹버블링을 이용한 이벤트 핸들러 제어
 const gnvNav = document.querySelector('.gnv__nav');
 
 gnvNav.addEventListener('mouseover', mouseOverEvent);
@@ -61,16 +61,8 @@ gnvNav.addEventListener('mouseover', mouseOverEvent);
 
 ``` 
 </h2> 
++ 자식 요소에 이벤트 핸들러를 등록.
 
-```javascript
-const gnvSub = document.querySelector('.gnv-sub');
-
-gnvSub.addEventListener('mouseleave', mouseLeaveEvent);
-
-function mouseLeaveEvent() {
-  gnvSub.style.display = 'none'; 
-}
-```
 <br/> 
 
 ![CVDM5cw02f](https://user-images.githubusercontent.com/79193369/112797005-becc5d80-90a5-11eb-84ee-3b48e3d33958.gif)
