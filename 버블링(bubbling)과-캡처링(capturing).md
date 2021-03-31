@@ -57,7 +57,7 @@ gnvNav.addEventListener('mouseover', mouseOverEvent);
 
 ```diff 
 ! 캡처링
-- 버블링과 반대 개념으로 조상 요소에 할당된 핸들러가 자식 요소까지 동작. 
+- 버블링과 반대 개념으로 조상 요소의 이벤트가 자식 요소까지 전달. 
 
 ``` 
 </h2> 
