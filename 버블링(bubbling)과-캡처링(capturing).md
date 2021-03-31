@@ -5,7 +5,11 @@
 ``` 
 <br/>
 
-✨ 버블링 or 캡처링 이벤트 알기
+## ✨ 버블링 or 캡처링 이벤트 알기
+![image](https://user-images.githubusercontent.com/79193369/113079352-d45d9680-920f-11eb-9647-21c270d03a14.png)
+<hr/>
+
+![image](https://user-images.githubusercontent.com/79193369/113079361-d9bae100-920f-11eb-83e8-23c51d487639.png)
 
  
 <h2>
@@ -19,6 +23,7 @@
 
 ![image](https://user-images.githubusercontent.com/79193369/112795067-f259b880-90a2-11eb-9e13-54367bfe231e.png)
 
+<br/>
 
 <h2>
 
