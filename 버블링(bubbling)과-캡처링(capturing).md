@@ -5,7 +5,7 @@
 ``` 
 <br/>
 
-## ✨ 버블링 or 캡처링 이벤트 알기
+## ✨ 버블링 or 캡처링이 적용되는 이벤트 알기
 ![image](https://user-images.githubusercontent.com/79193369/113079352-d45d9680-920f-11eb-9647-21c270d03a14.png)
 <hr/>
 
