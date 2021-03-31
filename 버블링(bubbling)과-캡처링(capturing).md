@@ -1,9 +1,13 @@
 # 버블링과 캡처링을 사용한 index.html 메뉴 구현   
 ```
 참조 파일 : comm-header.html, src/comm-header-menu.js  
+참고 사이트 : https://developer.mozilla.org/en-US/docs/Web/API/Element/mouseover_event
 ``` 
+<br/>
 
-<br/> 
+✨ 버블링 or 캡처링 이벤트 알기
+
+ 
 <h2>
 
 ```diff 
@@ -25,15 +29,19 @@
 </h2>
 
 ```javascript
+
+// 자식 요소에 일일이 등록 했을 때
 const gnvNavLi = document.querySelectorAll('.gnv__nav > li');
 
 gnvNavLi.forEach(function (userItem) {
   userItem.addEventListener('mouseenter', mouseEntEvent);
 });
 
-function mouseEntEvent() { 
-  gnvSub.style.display = 'block'; 
-}
+// 버블링을 이용한 이벤트 핸들러 제어
+const gnvNav = document.querySelector('.gnv__nav');
+
+gnvNav.addEventListener('mouseover', mouseOverEvent);
+
 ```
 <br/> 
  
