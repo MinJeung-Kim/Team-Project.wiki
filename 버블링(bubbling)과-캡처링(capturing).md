@@ -41,7 +41,8 @@ const gnvNavLi = document.querySelectorAll('.gnv__nav > li');
 gnvNavLi.forEach(function (userItem) {
   userItem.addEventListener('mouseenter', mouseEntEvent);
 });
-
+```
+```javascript
 // 🔹버블링을 이용한 이벤트 핸들러 제어
 const gnvNav = document.querySelector('.gnv__nav');
 
