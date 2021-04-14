@@ -23,6 +23,7 @@
 
 |일시|구분|주제|작성자|
 |--|--|--|--|
+|2021-04-14 / 21:00|회의|[백엔드 진행 상황 공유, 취업관련]()|김민정|
 |2021-04-07 / 21:00|회의|[코드리뷰 및 테이블 자료형,관리자페이지 폼 결정](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.04.07)|김보미|
 |2021-04-05 / 16:15|회의|[스프링 설명 및 진행 방향 회의](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.04.05)|박서윤|
 |2021-03-31 / 21:00|회의|[전체적 UI 페이지 코드리뷰](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.03.31)|김예담|
