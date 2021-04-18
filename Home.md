@@ -20,9 +20,10 @@
 - 공유한 정보는 필요한 경우 [wiki 기술문서](https://github.com/MinJeung-Kim/Team-Project/wiki/wiki-%EA%B8%B0%EC%88%A0%EB%AC%B8%EC%84%9C)에 추가한다.
 
 <br/>
-
+https://github.com/MinJeung-Kim/Team-Project/wiki/2021.04.15
 |일시|구분|주제|작성자|
 |--|--|--|--|
+|2021-04-15 / 17:00|회의|[ERP 수정](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.04.15)|김예담|
 |2021-04-14 / 21:00|회의|[백엔드 진행 상황 공유, 취업관련](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.04.14)|김민정|
 |2021-04-07 / 21:00|회의|[코드리뷰 및 테이블 자료형,관리자페이지 폼 결정](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.04.07)|김보미|
 |2021-04-05 / 16:15|회의|[스프링 설명 및 진행 방향 회의](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.04.05)|박서윤|
