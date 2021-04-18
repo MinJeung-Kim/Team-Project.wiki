@@ -20,7 +20,7 @@
 - 공유한 정보는 필요한 경우 [wiki 기술문서](https://github.com/MinJeung-Kim/Team-Project/wiki/wiki-%EA%B8%B0%EC%88%A0%EB%AC%B8%EC%84%9C)에 추가한다.
 
 <br/>
-https://github.com/MinJeung-Kim/Team-Project/wiki/2021.04.15
+
 |일시|구분|주제|작성자|
 |--|--|--|--|
 |2021-04-15 / 17:00|회의|[ERP 수정](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.04.15)|김예담|
