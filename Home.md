@@ -23,6 +23,7 @@
 
 |일시|구분|주제|작성자|
 |--|--|--|--|
+|2021-04-19 / 17:00|회의|[코드 리뷰 및 백엔드 진행 상황 공유](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.04.19)|박서윤|
 |2021-04-15 / 17:00|회의|[ERP 수정](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.04.15)|김예담|
 |2021-04-14 / 21:00|회의|[백엔드 진행 상황 공유, 취업관련](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.04.14)|김민정|
 |2021-04-07 / 21:00|회의|[코드리뷰 및 테이블 자료형,관리자페이지 폼 결정](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.04.07)|김보미|
