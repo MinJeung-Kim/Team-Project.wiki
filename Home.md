@@ -23,6 +23,7 @@
 
 |일시|구분|주제|작성자|
 |--|--|--|--|
+|2021-05-10 / 16:30|발표|[발표 자료 정리]()|김민정|
 |2021-05-06 / 21:00|회의|[1차 회고](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.05.06)|김민정|
 |2021-04-30 / 17:00|회의|[현재 프로젝트 개발 정리 일정 논의](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.04.30)|김민정|
 |2021-04-19 / 17:00|회의|[코드 리뷰 및 백엔드 진행 상황 공유](https://github.com/MinJeung-Kim/Team-Project/wiki/2021.04.19)|박서윤|
